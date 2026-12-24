@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "适配261130.2服务端",
+  "changelog": "适配261223.2服务端",
   "conflicts": [],
   "delisted": false,
   "description": "自动导航到星门与空间站时，跃迁距离改为0米；最后一跳前往目标空间站时也直接跃迁到0米。手动跃迁距离不受影响。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-autopilot-warp-zero/releases/download/v1.0.3/autopilot-warp-zero-1.0.3.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-autopilot-warp-zero/releases/download/v1.0.4/autopilot-warp-zero-1.0.4.zip"
     }
   ],
   "evejsVersions": [
@@ -22,7 +22,8 @@
     "261115.x",
     "261125.x",
     "261126.x",
-    "261130.x"
+    "261130.x",
+    "261223.x"
   ],
   "featured": false,
   "highlights": [
@@ -33,18 +34,18 @@
   ],
   "history": [],
   "id": "autopilot-warp-zero",
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-24",
   "readme": [
     "自动导航到星门与空间站时，跃迁距离改为0米；最后一跳前往目标空间站时也直接跃迁到0米。"
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-autopilot-warp-zero",
   "requiresRestart": true,
-  "sha256": "455bc443da8480881817d245fdced40f4c6351871cfe8e1465d212a9799b0592",
-  "sizeBytes": 18358,
+  "sha256": "7b6320e8c1e926943619c155eed86ecb12dfe2f7e67695a64bbb02dc2213488c",
+  "sizeBytes": 24175,
   "tags": [
     "自动导航",
     "跃迁",
     "玩法"
   ],
-  "version": "1.0.3"
+  "version": "1.0.4"
 }
